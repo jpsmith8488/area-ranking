@@ -1,0 +1,321 @@
+% Options for packages loaded elsewhere
+\PassOptionsToPackage{unicode}{hyperref}
+\PassOptionsToPackage{hyphens}{url}
+%
+\documentclass[
+  11pt,
+]{article}
+\usepackage{amsmath,amssymb}
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage[T1]{fontenc}
+  \usepackage[utf8]{inputenc}
+  \usepackage{textcomp} % provide euro and other symbols
+\else % if luatex or xetex
+  \usepackage{unicode-math} % this also loads fontspec
+  \defaultfontfeatures{Scale=MatchLowercase}
+  \defaultfontfeatures[\rmfamily]{Ligatures=TeX,Scale=1}
+\fi
+\usepackage{lmodern}
+\ifPDFTeX\else
+  % xetex/luatex font selection
+  \setmainfont[]{DejaVu Serif}
+  \setsansfont[]{DejaVu Sans}
+  \setmonofont[]{DejaVu Sans Mono}
+\fi
+% Use upquote if available, for straight quotes in verbatim environments
+\IfFileExists{upquote.sty}{\usepackage{upquote}}{}
+\IfFileExists{microtype.sty}{% use microtype if available
+  \usepackage[]{microtype}
+  \UseMicrotypeSet[protrusion]{basicmath} % disable protrusion for tt fonts
+}{}
+\makeatletter
+\@ifundefined{KOMAClassName}{% if non-KOMA class
+  \IfFileExists{parskip.sty}{%
+    \usepackage{parskip}
+  }{% else
+    \setlength{\parindent}{0pt}
+    \setlength{\parskip}{6pt plus 2pt minus 1pt}}
+}{% if KOMA class
+  \KOMAoptions{parskip=half}}
+\makeatother
+\usepackage{xcolor}
+\usepackage[margin=1in]{geometry}
+\usepackage{color}
+\usepackage{fancyvrb}
+\newcommand{\VerbBar}{|}
+\newcommand{\VERB}{\Verb[commandchars=\\\{\}]}
+\DefineVerbatimEnvironment{Highlighting}{Verbatim}{commandchars=\\\{\}}
+% Add ',fontsize=\small' for more characters per line
+\usepackage{framed}
+\definecolor{shadecolor}{RGB}{248,248,248}
+\newenvironment{Shaded}{\begin{snugshade}}{\end{snugshade}}
+\newcommand{\AlertTok}[1]{\textcolor[rgb]{0.94,0.16,0.16}{#1}}
+\newcommand{\AnnotationTok}[1]{\textcolor[rgb]{0.56,0.35,0.01}{\textbf{\textit{#1}}}}
+\newcommand{\AttributeTok}[1]{\textcolor[rgb]{0.13,0.29,0.53}{#1}}
+\newcommand{\BaseNTok}[1]{\textcolor[rgb]{0.00,0.00,0.81}{#1}}
+\newcommand{\BuiltInTok}[1]{#1}
+\newcommand{\CharTok}[1]{\textcolor[rgb]{0.31,0.60,0.02}{#1}}
+\newcommand{\CommentTok}[1]{\textcolor[rgb]{0.56,0.35,0.01}{\textit{#1}}}
+\newcommand{\CommentVarTok}[1]{\textcolor[rgb]{0.56,0.35,0.01}{\textbf{\textit{#1}}}}
+\newcommand{\ConstantTok}[1]{\textcolor[rgb]{0.56,0.35,0.01}{#1}}
+\newcommand{\ControlFlowTok}[1]{\textcolor[rgb]{0.13,0.29,0.53}{\textbf{#1}}}
+\newcommand{\DataTypeTok}[1]{\textcolor[rgb]{0.13,0.29,0.53}{#1}}
+\newcommand{\DecValTok}[1]{\textcolor[rgb]{0.00,0.00,0.81}{#1}}
+\newcommand{\DocumentationTok}[1]{\textcolor[rgb]{0.56,0.35,0.01}{\textbf{\textit{#1}}}}
+\newcommand{\ErrorTok}[1]{\textcolor[rgb]{0.64,0.00,0.00}{\textbf{#1}}}
+\newcommand{\ExtensionTok}[1]{#1}
+\newcommand{\FloatTok}[1]{\textcolor[rgb]{0.00,0.00,0.81}{#1}}
+\newcommand{\FunctionTok}[1]{\textcolor[rgb]{0.13,0.29,0.53}{\textbf{#1}}}
+\newcommand{\ImportTok}[1]{#1}
+\newcommand{\InformationTok}[1]{\textcolor[rgb]{0.56,0.35,0.01}{\textbf{\textit{#1}}}}
+\newcommand{\KeywordTok}[1]{\textcolor[rgb]{0.13,0.29,0.53}{\textbf{#1}}}
+\newcommand{\NormalTok}[1]{#1}
+\newcommand{\OperatorTok}[1]{\textcolor[rgb]{0.81,0.36,0.00}{\textbf{#1}}}
+\newcommand{\OtherTok}[1]{\textcolor[rgb]{0.56,0.35,0.01}{#1}}
+\newcommand{\PreprocessorTok}[1]{\textcolor[rgb]{0.56,0.35,0.01}{\textit{#1}}}
+\newcommand{\RegionMarkerTok}[1]{#1}
+\newcommand{\SpecialCharTok}[1]{\textcolor[rgb]{0.81,0.36,0.00}{\textbf{#1}}}
+\newcommand{\SpecialStringTok}[1]{\textcolor[rgb]{0.31,0.60,0.02}{#1}}
+\newcommand{\StringTok}[1]{\textcolor[rgb]{0.31,0.60,0.02}{#1}}
+\newcommand{\VariableTok}[1]{\textcolor[rgb]{0.00,0.00,0.00}{#1}}
+\newcommand{\VerbatimStringTok}[1]{\textcolor[rgb]{0.31,0.60,0.02}{#1}}
+\newcommand{\WarningTok}[1]{\textcolor[rgb]{0.56,0.35,0.01}{\textbf{\textit{#1}}}}
+\setlength{\emergencystretch}{3em} % prevent overfull lines
+\providecommand{\tightlist}{%
+  \setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+\setcounter{secnumdepth}{-\maxdimen} % remove section numbering
+\ifLuaTeX
+  \usepackage{selnolig}  % disable illegal ligatures
+\fi
+\IfFileExists{bookmark.sty}{\usepackage{bookmark}}{\usepackage{hyperref}}
+\IfFileExists{xurl.sty}{\usepackage{xurl}}{} % add URL line breaks if available
+\urlstyle{same}
+\hypersetup{
+  hidelinks,
+  pdfcreator={LaTeX via pandoc}}
+
+\author{}
+\date{}
+
+\begin{document}
+
+\hypertarget{area-ranking-of-connected-planar-frameworks}{%
+\section{Area Ranking of Connected Planar
+Frameworks}\label{area-ranking-of-connected-planar-frameworks}}
+
+Code and data accompanying the paper:
+
+\begin{quote}
+\textbf{Area Ranking of Connected Planar Frameworks with Unit-Length
+Edges Across Euclidean, Spherical, and Hyperbolic Geometries}
+
+Justin P. Smith, \emph{Journal of Experimental Mathematics} (2026)
+\end{quote}
+
+\hypertarget{what-this-code-does}{%
+\subsection{What this code does}\label{what-this-code-does}}
+
+Given \emph{n} unit-length segments joined into a connected planar
+graph, this code determines which graph topology encloses the most area.
+It carries out a complete census for n = 3 through 10, ranking every
+non-isomorphic connected planar topology by maximum enclosed area across
+three constant-curvature geometries: Euclidean, spherical (R = 10), and
+hyperbolic (K = −1).
+
+\hypertarget{requirements}{%
+\subsection{Requirements}\label{requirements}}
+
+\begin{itemize}
+\tightlist
+\item
+  Python ≥ 3.10
+\item
+  numpy ≥ 1.24
+\item
+  scipy ≥ 1.10
+\item
+  networkx ≥ 3.1
+\end{itemize}
+
+Optional (only needed to regenerate the crossover figure): - matplotlib
+≥ 3.7
+
+\hypertarget{installation}{%
+\subsection{Installation}\label{installation}}
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\FunctionTok{git}\NormalTok{ clone https://github.com/jpsmith8488/area{-}ranking.git}
+\BuiltInTok{cd}\NormalTok{ area{-}ranking}
+\ExtensionTok{pip}\NormalTok{ install }\AttributeTok{{-}r}\NormalTok{ requirements.txt}
+\end{Highlighting}
+\end{Shaded}
+
+\hypertarget{quick-start}{%
+\subsection{Quick start}\label{quick-start}}
+
+\textbf{Euclidean-only demo} (a few minutes):
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\ExtensionTok{python}\NormalTok{ src/main.py}
+\end{Highlighting}
+\end{Shaded}
+
+Enumerates and optimises all topologies for n = 3..7 in Euclidean
+geometry. Produces SVG rankings and a summary report in
+\texttt{results/}.
+
+\textbf{Full cross-geometry computation} (approximately 21 hours):
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\ExtensionTok{python}\NormalTok{ src/compute\_n8.py }\AttributeTok{{-}{-}max{-}n}\NormalTok{ 10}
+\end{Highlighting}
+\end{Shaded}
+
+Runs the complete pipeline --- Euclidean, spherical (R = 10), and
+hyperbolic (K = −1) --- for n = 3..10. Results appear in
+\texttt{results\_production/}.
+
+\textbf{Reproduce all paper results in one command:}
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\ExtensionTok{./run\_all.sh}
+\end{Highlighting}
+\end{Shaded}
+
+Or for a quick five-minute check:
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\ExtensionTok{./run\_all.sh} \AttributeTok{{-}{-}quick}
+\end{Highlighting}
+\end{Shaded}
+
+\hypertarget{repository-structure}{%
+\subsection{Repository structure}\label{repository-structure}}
+
+\begin{verbatim}
+area-ranking/
+├── src/
+│   ├── enumerate.py          Original graph enumeration
+│   ├── enumerate_fast.py     Optimised enumeration (used for paper)
+│   ├── optimize.py           Euclidean-only optimiser (original)
+│   ├── optimize_v2.py        Three-geometry optimiser (used for paper)
+│   ├── render.py             SVG rendering of ranked configurations
+│   ├── main.py               Euclidean-only driver (quick demo)
+│   ├── compute_n8.py         Full cross-geometry production driver
+│   ├── curvature_sweep.py    Binary search for reversal thresholds
+│   └── investigate.py        Decomposition test & pendant analysis
+├── data/                     Precomputed results (inspect without running)
+│   ├── full_report.txt       Cross-geometry ranking, n = 3..10
+│   ├── crossover_n5.pdf      Crossover figure for the paper
+│   ├── ranking_n{3..10}.svg  Visual rankings for each n
+│   └── sweep_n5_pair*.csv    Curvature sweep data for n = 5 reversals
+├── requirements.txt
+├── run_all.sh                One-command reproduction script
+├── REPRODUCE.md              Maps each paper result to a command
+├── LICENSE                   MIT License
+└── CITATION.cff              Citation metadata
+\end{verbatim}
+
+\hypertarget{modules}{%
+\subsection{Modules}\label{modules}}
+
+The pipeline has three layers.
+
+\textbf{Enumeration.} \texttt{enumerate\_fast.py} grows connected graphs
+edge-by-edge from K₂, deduplicates by multi-invariant hashing (degree
+sequence, triangle count, Weisfeiler--Leman), filters for planarity
+(Boyer--Myrvold) and cyclicity. \texttt{enumerate.py} is the original,
+slower implementation retained for reference.
+
+\textbf{Optimisation.} \texttt{optimize\_v2.py} maximises total
+bounded-face area subject to unit-edge-length constraints using SLSQP
+with multiple restarts. Three geometry backends: Euclidean (2D
+coordinates), spherical (θ, φ on S²), hyperbolic (Poincaré disk). Also
+handles equivalence-class collapsing via the \texttt{topo\_sig}
+function. \texttt{optimize.py} is the Euclidean-only original.
+
+\textbf{Analysis and rendering.} \texttt{compute\_n8.py} orchestrates
+the full pipeline: enumerate, optimise in all three geometries, rank,
+detect reversals, checkpoint, and render SVG.
+\texttt{curvature\_sweep.py} performs a binary search over hyperbolic
+edge length to locate reversal thresholds. \texttt{investigate.py} tests
+the biconnected-component decomposition conjecture and analyses the
+anomalous pendant topology. \texttt{render.py} generates the SVG
+visualisations.
+
+\hypertarget{precomputed-data}{%
+\subsection{Precomputed data}\label{precomputed-data}}
+
+The \texttt{data/} directory contains all outputs so that reviewers can
+inspect results without running the computation:
+
+\begin{itemize}
+\tightlist
+\item
+  \texttt{full\_report.txt} --- Complete cross-geometry ranking for n =
+  3..10 (445 equivalence classes at n = 10, with Euclidean, spherical,
+  and hyperbolic areas and ranks for each).
+\item
+  \texttt{ranking\_n\{3..10\}.svg} --- Visual ranking of every
+  configuration, openable in any web browser.
+\item
+  \texttt{sweep\_n5\_pair\{0..3\}.csv} --- Raw curvature sweep data for
+  the four reversing pairs at n = 5.
+\item
+  \texttt{crossover\_n5.pdf} --- The crossover figure from the paper.
+\end{itemize}
+
+\hypertarget{resuming-interrupted-runs}{%
+\subsection{Resuming interrupted runs}\label{resuming-interrupted-runs}}
+
+The production driver checkpoints after each value of n:
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\ExtensionTok{python}\NormalTok{ src/compute\_n8.py }\AttributeTok{{-}{-}max{-}n}\NormalTok{ 10 }\AttributeTok{{-}{-}resume}
+\end{Highlighting}
+\end{Shaded}
+
+This skips any n for which a checkpoint already exists in
+\texttt{results\_production/checkpoints/}.
+
+\hypertarget{computing-a-single-value-of-n}{%
+\subsection{Computing a single value of
+n}\label{computing-a-single-value-of-n}}
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\ExtensionTok{python}\NormalTok{ src/compute\_n8.py }\AttributeTok{{-}{-}n}\NormalTok{ 5}
+\end{Highlighting}
+\end{Shaded}
+
+Runs only n = 5, producing checkpoint JSON, SVG, and console output.
+
+\hypertarget{citation}{%
+\subsection{Citation}\label{citation}}
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\VariableTok{@article}\NormalTok{\{}\OtherTok{smith2026area}\NormalTok{,}
+  \DataTypeTok{author}\NormalTok{  = \{Smith, Justin P.\},}
+  \DataTypeTok{title}\NormalTok{   = \{Area Ranking of Connected Planar Frameworks with}
+\NormalTok{             Unit{-}Length Edges Across \{Euclidean\}, Spherical,}
+\NormalTok{             and Hyperbolic Geometries\},}
+  \DataTypeTok{journal}\NormalTok{ = \{Journal of Experimental Mathematics\},}
+  \DataTypeTok{year}\NormalTok{    = \{2026\}}
+\NormalTok{\}}
+\end{Highlighting}
+\end{Shaded}
+
+\hypertarget{license}{%
+\subsection{License}\label{license}}
+
+MIT License. See \url{LICENSE}.
+
+\end{document}

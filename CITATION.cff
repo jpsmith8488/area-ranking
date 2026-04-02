@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the accompanying paper."
+title: "Area Ranking of Connected Planar Frameworks"
+type: software
+authors:
+  - family-names: "Smith"
+    given-names: "Justin P."
+license: MIT
+repository-code: "https://github.com/jpsmith8488/area-ranking"
+preferred-citation:
+  type: article
+  authors:
+    - family-names: "Smith"
+      given-names: "Justin P."
+  title: "Area Ranking of Connected Planar Frameworks with Unit-Length Edges Across Euclidean, Spherical, and Hyperbolic Geometries"
+  journal: "Journal of Experimental Mathematics"
+  year: 2026

@@ -1,0 +1,308 @@
+% Options for packages loaded elsewhere
+\PassOptionsToPackage{unicode}{hyperref}
+\PassOptionsToPackage{hyphens}{url}
+%
+\documentclass[
+  11pt,
+]{article}
+\usepackage{amsmath,amssymb}
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage[T1]{fontenc}
+  \usepackage[utf8]{inputenc}
+  \usepackage{textcomp} % provide euro and other symbols
+\else % if luatex or xetex
+  \usepackage{unicode-math} % this also loads fontspec
+  \defaultfontfeatures{Scale=MatchLowercase}
+  \defaultfontfeatures[\rmfamily]{Ligatures=TeX,Scale=1}
+\fi
+\usepackage{lmodern}
+\ifPDFTeX\else
+  % xetex/luatex font selection
+  \setmainfont[]{DejaVu Serif}
+  \setsansfont[]{DejaVu Sans}
+  \setmonofont[]{DejaVu Sans Mono}
+\fi
+% Use upquote if available, for straight quotes in verbatim environments
+\IfFileExists{upquote.sty}{\usepackage{upquote}}{}
+\IfFileExists{microtype.sty}{% use microtype if available
+  \usepackage[]{microtype}
+  \UseMicrotypeSet[protrusion]{basicmath} % disable protrusion for tt fonts
+}{}
+\makeatletter
+\@ifundefined{KOMAClassName}{% if non-KOMA class
+  \IfFileExists{parskip.sty}{%
+    \usepackage{parskip}
+  }{% else
+    \setlength{\parindent}{0pt}
+    \setlength{\parskip}{6pt plus 2pt minus 1pt}}
+}{% if KOMA class
+  \KOMAoptions{parskip=half}}
+\makeatother
+\usepackage{xcolor}
+\usepackage[margin=1in]{geometry}
+\usepackage{color}
+\usepackage{fancyvrb}
+\newcommand{\VerbBar}{|}
+\newcommand{\VERB}{\Verb[commandchars=\\\{\}]}
+\DefineVerbatimEnvironment{Highlighting}{Verbatim}{commandchars=\\\{\}}
+% Add ',fontsize=\small' for more characters per line
+\usepackage{framed}
+\definecolor{shadecolor}{RGB}{248,248,248}
+\newenvironment{Shaded}{\begin{snugshade}}{\end{snugshade}}
+\newcommand{\AlertTok}[1]{\textcolor[rgb]{0.94,0.16,0.16}{#1}}
+\newcommand{\AnnotationTok}[1]{\textcolor[rgb]{0.56,0.35,0.01}{\textbf{\textit{#1}}}}
+\newcommand{\AttributeTok}[1]{\textcolor[rgb]{0.13,0.29,0.53}{#1}}
+\newcommand{\BaseNTok}[1]{\textcolor[rgb]{0.00,0.00,0.81}{#1}}
+\newcommand{\BuiltInTok}[1]{#1}
+\newcommand{\CharTok}[1]{\textcolor[rgb]{0.31,0.60,0.02}{#1}}
+\newcommand{\CommentTok}[1]{\textcolor[rgb]{0.56,0.35,0.01}{\textit{#1}}}
+\newcommand{\CommentVarTok}[1]{\textcolor[rgb]{0.56,0.35,0.01}{\textbf{\textit{#1}}}}
+\newcommand{\ConstantTok}[1]{\textcolor[rgb]{0.56,0.35,0.01}{#1}}
+\newcommand{\ControlFlowTok}[1]{\textcolor[rgb]{0.13,0.29,0.53}{\textbf{#1}}}
+\newcommand{\DataTypeTok}[1]{\textcolor[rgb]{0.13,0.29,0.53}{#1}}
+\newcommand{\DecValTok}[1]{\textcolor[rgb]{0.00,0.00,0.81}{#1}}
+\newcommand{\DocumentationTok}[1]{\textcolor[rgb]{0.56,0.35,0.01}{\textbf{\textit{#1}}}}
+\newcommand{\ErrorTok}[1]{\textcolor[rgb]{0.64,0.00,0.00}{\textbf{#1}}}
+\newcommand{\ExtensionTok}[1]{#1}
+\newcommand{\FloatTok}[1]{\textcolor[rgb]{0.00,0.00,0.81}{#1}}
+\newcommand{\FunctionTok}[1]{\textcolor[rgb]{0.13,0.29,0.53}{\textbf{#1}}}
+\newcommand{\ImportTok}[1]{#1}
+\newcommand{\InformationTok}[1]{\textcolor[rgb]{0.56,0.35,0.01}{\textbf{\textit{#1}}}}
+\newcommand{\KeywordTok}[1]{\textcolor[rgb]{0.13,0.29,0.53}{\textbf{#1}}}
+\newcommand{\NormalTok}[1]{#1}
+\newcommand{\OperatorTok}[1]{\textcolor[rgb]{0.81,0.36,0.00}{\textbf{#1}}}
+\newcommand{\OtherTok}[1]{\textcolor[rgb]{0.56,0.35,0.01}{#1}}
+\newcommand{\PreprocessorTok}[1]{\textcolor[rgb]{0.56,0.35,0.01}{\textit{#1}}}
+\newcommand{\RegionMarkerTok}[1]{#1}
+\newcommand{\SpecialCharTok}[1]{\textcolor[rgb]{0.81,0.36,0.00}{\textbf{#1}}}
+\newcommand{\SpecialStringTok}[1]{\textcolor[rgb]{0.31,0.60,0.02}{#1}}
+\newcommand{\StringTok}[1]{\textcolor[rgb]{0.31,0.60,0.02}{#1}}
+\newcommand{\VariableTok}[1]{\textcolor[rgb]{0.00,0.00,0.00}{#1}}
+\newcommand{\VerbatimStringTok}[1]{\textcolor[rgb]{0.31,0.60,0.02}{#1}}
+\newcommand{\WarningTok}[1]{\textcolor[rgb]{0.56,0.35,0.01}{\textbf{\textit{#1}}}}
+\usepackage{longtable,booktabs,array}
+\usepackage{calc} % for calculating minipage widths
+% Correct order of tables after \paragraph or \subparagraph
+\usepackage{etoolbox}
+\makeatletter
+\patchcmd\longtable{\par}{\if@noskipsec\mbox{}\fi\par}{}{}
+\makeatother
+% Allow footnotes in longtable head/foot
+\IfFileExists{footnotehyper.sty}{\usepackage{footnotehyper}}{\usepackage{footnote}}
+\makesavenoteenv{longtable}
+\setlength{\emergencystretch}{3em} % prevent overfull lines
+\providecommand{\tightlist}{%
+  \setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+\setcounter{secnumdepth}{-\maxdimen} % remove section numbering
+\ifLuaTeX
+  \usepackage{selnolig}  % disable illegal ligatures
+\fi
+\IfFileExists{bookmark.sty}{\usepackage{bookmark}}{\usepackage{hyperref}}
+\IfFileExists{xurl.sty}{\usepackage{xurl}}{} % add URL line breaks if available
+\urlstyle{same}
+\hypersetup{
+  hidelinks,
+  pdfcreator={LaTeX via pandoc}}
+
+\author{}
+\date{}
+
+\begin{document}
+
+\hypertarget{reproducing-the-papers-results}{%
+\section{Reproducing the Paper's
+Results}\label{reproducing-the-papers-results}}
+
+This document maps each table, figure, and claim in the paper to the
+command that produces it. All commands are run from the repository root.
+
+\hypertarget{prerequisites}{%
+\subsection{Prerequisites}\label{prerequisites}}
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\ExtensionTok{pip}\NormalTok{ install }\AttributeTok{{-}r}\NormalTok{ requirements.txt}
+\end{Highlighting}
+\end{Shaded}
+
+Tested on Python 3.11 and 3.12. All computations are single-threaded.
+
+\hypertarget{estimated-runtimes-apple-m3-max-64-gb}{%
+\subsection{Estimated runtimes (Apple M3 Max, 64
+GB)}\label{estimated-runtimes-apple-m3-max-64-gb}}
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 4\tabcolsep) * \real{0.3333}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 4\tabcolsep) * \real{0.3333}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 4\tabcolsep) * \real{0.3333}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Command
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Scope
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Time
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+\texttt{python\ src/main.py} & Euclidean, n = 3..7 & \textasciitilde5
+min \\
+\texttt{python\ src/compute\_n8.py\ -\/-n\ 5} & Three geometries, n = 5
+only & \textasciitilde6 s \\
+\texttt{python\ src/compute\_n8.py\ -\/-max-n\ 8} & Three geometries, n
+= 3..8 & \textasciitilde3 h \\
+\texttt{python\ src/compute\_n8.py\ -\/-max-n\ 10} & Three geometries, n
+= 3..10 & \textasciitilde21 h \\
+\texttt{python\ src/investigate.py} & Decomposition + pendant analysis &
+\textasciitilde20 min \\
+\texttt{python\ src/curvature\_sweep.py} & Curvature sweep, n = 5 &
+\textasciitilde30 min \\
+\end{longtable}
+
+\hypertarget{table-1-enumeration-counts}{%
+\subsection{Table 1: Enumeration
+counts}\label{table-1-enumeration-counts}}
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\ExtensionTok{python}\NormalTok{ src/enumerate\_fast.py}
+\end{Highlighting}
+\end{Shaded}
+
+Prints the number of connected, planar, and cyclic graphs for each n =
+3..10. These correspond directly to the columns of Table 1.
+
+\hypertarget{table-2-cross-geometry-ranking-for-n-5}{%
+\subsection{Table 2: Cross-geometry ranking for n =
+5}\label{table-2-cross-geometry-ranking-for-n-5}}
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\ExtensionTok{python}\NormalTok{ src/compute\_n8.py }\AttributeTok{{-}{-}n}\NormalTok{ 5}
+\end{Highlighting}
+\end{Shaded}
+
+Produces \texttt{results\_production/checkpoints/n5.json} with areas and
+ranks for all six equivalence classes in Euclidean, spherical, and
+hyperbolic geometry. The six rows of Table 2 are these six classes.
+
+The precomputed version is in \texttt{data/full\_report.txt} (search for
+``n = 5'').
+
+\hypertarget{table-3-reversal-counts-by-n}{%
+\subsection{Table 3: Reversal counts by
+n}\label{table-3-reversal-counts-by-n}}
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\ExtensionTok{python}\NormalTok{ src/compute\_n8.py }\AttributeTok{{-}{-}max{-}n}\NormalTok{ 10}
+\end{Highlighting}
+\end{Shaded}
+
+The full report (\texttt{results\_production/full\_report.txt}) lists
+the number of hyperbolic and spherical rank reversals for each n.~These
+counts populate Table 3. Precomputed: \texttt{data/full\_report.txt}.
+
+\hypertarget{figure-1-crossover-plot}{%
+\subsection{Figure 1: Crossover plot}\label{figure-1-crossover-plot}}
+
+The figure is generated from the curvature sweep data. To regenerate the
+sweep data:
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\ExtensionTok{python}\NormalTok{ src/curvature\_sweep.py}
+\end{Highlighting}
+\end{Shaded}
+
+This produces \texttt{results\_production/sweep\_n5\_pair*.csv}.
+Precomputed versions are in \texttt{data/sweep\_n5\_pair*.csv}.
+
+The figure itself (\texttt{data/crossover\_n5.pdf}) was generated from
+these CSVs using matplotlib. To regenerate it:
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\CommentTok{\# Requires: pip install matplotlib}
+\ImportTok{import}\NormalTok{ csv, matplotlib}
+\NormalTok{matplotlib.use(}\StringTok{\textquotesingle{}Agg\textquotesingle{}}\NormalTok{)}
+\ImportTok{import}\NormalTok{ matplotlib.pyplot }\ImportTok{as}\NormalTok{ plt}
+\ImportTok{import}\NormalTok{ numpy }\ImportTok{as}\NormalTok{ np}
+
+\NormalTok{L0, sq, an }\OperatorTok{=}\NormalTok{ [], [], []}
+\ControlFlowTok{with} \BuiltInTok{open}\NormalTok{(}\StringTok{\textquotesingle{}data/sweep\_n5\_pair0.csv\textquotesingle{}}\NormalTok{) }\ImportTok{as}\NormalTok{ f:}
+    \ControlFlowTok{for}\NormalTok{ row }\KeywordTok{in}\NormalTok{ csv.DictReader(f):}
+\NormalTok{        L }\OperatorTok{=} \BuiltInTok{float}\NormalTok{(row[}\StringTok{\textquotesingle{}L\textquotesingle{}}\NormalTok{].strip())}
+        \ControlFlowTok{if}\NormalTok{ L }\OperatorTok{\textless{}=} \FloatTok{2.0}\NormalTok{:}
+\NormalTok{            L0.append(L)}\OperatorTok{;}\NormalTok{ sq.append(}\BuiltInTok{float}\NormalTok{(row[}\StringTok{\textquotesingle{}area\_i\textquotesingle{}}\NormalTok{].strip()))}
+\NormalTok{            an.append(}\BuiltInTok{float}\NormalTok{(row[}\StringTok{\textquotesingle{}area\_j\textquotesingle{}}\NormalTok{].strip()))}
+\NormalTok{L2, nm }\OperatorTok{=}\NormalTok{ [], []}
+\ControlFlowTok{with} \BuiltInTok{open}\NormalTok{(}\StringTok{\textquotesingle{}data/sweep\_n5\_pair2.csv\textquotesingle{}}\NormalTok{) }\ImportTok{as}\NormalTok{ f:}
+    \ControlFlowTok{for}\NormalTok{ row }\KeywordTok{in}\NormalTok{ csv.DictReader(f):}
+\NormalTok{        L }\OperatorTok{=} \BuiltInTok{float}\NormalTok{(row[}\StringTok{\textquotesingle{}L\textquotesingle{}}\NormalTok{].strip())}
+        \ControlFlowTok{if}\NormalTok{ L }\OperatorTok{\textless{}=} \FloatTok{2.0}\NormalTok{:}
+\NormalTok{            L2.append(L)}\OperatorTok{;}\NormalTok{ nm.append(}\BuiltInTok{float}\NormalTok{(row[}\StringTok{\textquotesingle{}area\_i\textquotesingle{}}\NormalTok{].strip()))}
+
+\NormalTok{fig, ax }\OperatorTok{=}\NormalTok{ plt.subplots(figsize}\OperatorTok{=}\NormalTok{(}\FloatTok{6.5}\NormalTok{, }\FloatTok{4.2}\NormalTok{))}
+\NormalTok{fig.patch.set\_alpha(}\FloatTok{0.0}\NormalTok{)}\OperatorTok{;}\NormalTok{ ax.patch.set\_alpha(}\FloatTok{0.0}\NormalTok{)}
+\NormalTok{ax.plot(L0, an, color}\OperatorTok{=}\StringTok{\textquotesingle{}\#c44e28\textquotesingle{}}\NormalTok{, lw}\OperatorTok{=}\DecValTok{2}\NormalTok{, label}\OperatorTok{=}\VerbatimStringTok{r\textquotesingle{}$\textbackslash{}triangle$+2p (b): adjacent\textquotesingle{}}\NormalTok{)}
+\NormalTok{ax.plot(L0, sq, color}\OperatorTok{=}\StringTok{\textquotesingle{}\#2b5ea7\textquotesingle{}}\NormalTok{, lw}\OperatorTok{=}\FloatTok{1.6}\NormalTok{, label}\OperatorTok{=}\StringTok{\textquotesingle{}4{-}gon+1p (Eucl. rank 2)\textquotesingle{}}\NormalTok{)}
+\NormalTok{ax.plot(L2, nm, color}\OperatorTok{=}\StringTok{\textquotesingle{}\#777\textquotesingle{}}\NormalTok{, lw}\OperatorTok{=}\FloatTok{1.4}\NormalTok{, ls}\OperatorTok{=}\StringTok{\textquotesingle{}{-}{-}\textquotesingle{}}\NormalTok{, label}\OperatorTok{=}\VerbatimStringTok{r\textquotesingle{}$\textbackslash{}triangle$+2p (a,c): other\textquotesingle{}}\NormalTok{)}
+\NormalTok{ax.set\_xlabel(}\VerbatimStringTok{r\textquotesingle{}Hyperbolic edge length $L$\textquotesingle{}}\NormalTok{)}
+\NormalTok{ax.set\_ylabel(}\StringTok{\textquotesingle{}Maximum enclosed area\textquotesingle{}}\NormalTok{)}
+\NormalTok{ax.set\_xlim(}\DecValTok{0}\NormalTok{, }\FloatTok{2.05}\NormalTok{)}\OperatorTok{;}\NormalTok{ ax.set\_ylim(}\DecValTok{0}\NormalTok{, }\FloatTok{3.6}\NormalTok{)}
+\NormalTok{ax.legend(loc}\OperatorTok{=}\StringTok{\textquotesingle{}upper left\textquotesingle{}}\NormalTok{, frameon}\OperatorTok{=}\VariableTok{True}\NormalTok{, framealpha}\OperatorTok{=}\DecValTok{1}\NormalTok{, facecolor}\OperatorTok{=}\StringTok{\textquotesingle{}white\textquotesingle{}}\NormalTok{)}
+\NormalTok{ax.spines[}\StringTok{\textquotesingle{}top\textquotesingle{}}\NormalTok{].set\_visible(}\VariableTok{False}\NormalTok{)}\OperatorTok{;}\NormalTok{ ax.spines[}\StringTok{\textquotesingle{}right\textquotesingle{}}\NormalTok{].set\_visible(}\VariableTok{False}\NormalTok{)}
+\NormalTok{plt.tight\_layout()}
+\NormalTok{plt.savefig(}\StringTok{\textquotesingle{}crossover\_n5.pdf\textquotesingle{}}\NormalTok{, bbox\_inches}\OperatorTok{=}\StringTok{\textquotesingle{}tight\textquotesingle{}}\NormalTok{, transparent}\OperatorTok{=}\VariableTok{True}\NormalTok{)}
+\end{Highlighting}
+\end{Shaded}
+
+\hypertarget{proposition-2-biconnected-component-decomposition}{%
+\subsection{Proposition 2: Biconnected-component
+decomposition}\label{proposition-2-biconnected-component-decomposition}}
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\ExtensionTok{python}\NormalTok{ src/investigate.py}
+\end{Highlighting}
+\end{Shaded}
+
+Part A tests whether A\emph{(G) = Σ A}(Bᵢ) for every graph in the census
+with n ≤ 6. Expected output: zero violations, maximum discrepancy
+\textless{} 10⁻¹⁴.
+
+\hypertarget{section-5.3-anomalous-pendant-topology}{%
+\subsection{Section 5.3: Anomalous pendant
+topology}\label{section-5.3-anomalous-pendant-topology}}
+
+The same \texttt{investigate.py} run produces Part B, which identifies
+all three triangle-with-two-pendants topologies at n = 5, computes their
+hyperbolic areas at multiple edge lengths, and reports which attachment
+pattern causes the reversal.
+
+\hypertarget{svg-ranking-figures}{%
+\subsection{SVG ranking figures}\label{svg-ranking-figures}}
+
+All SVG files in \texttt{data/ranking\_n\{3..10\}.svg} are produced
+automatically by \texttt{compute\_n8.py}. Open in any web browser.
+
+\hypertarget{verifying-precomputed-data}{%
+\subsection{Verifying precomputed
+data}\label{verifying-precomputed-data}}
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\ExtensionTok{python}\NormalTok{ src/compute\_n8.py }\AttributeTok{{-}{-}n}\NormalTok{ 5}
+\FunctionTok{diff}\NormalTok{ results\_production/checkpoints/n5.json }\OperatorTok{\textless{}}\NormalTok{previous\_checkpoint}\OperatorTok{\textgreater{}}
+\end{Highlighting}
+\end{Shaded}
+
+Numerical values should agree to within optimiser tolerance
+(\textasciitilde10⁻³ for hyperbolic areas, \textasciitilde10⁻¹² for
+Euclidean cycle areas).
+
+\end{document}

@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1300" height="820" viewBox="0 0 1300 820">
+  <rect width="1300" height="820" fill="white"/>
+  <text x="650.0" y="35" text-anchor="middle" font-family="CMU Serif, Georgia, serif" font-size="20" font-weight="bold" fill="#34495E">Area-Enclosing Configurations: n = 5 Segments</text>
+  <text x="650.0" y="52" text-anchor="middle" font-family="CMU Serif, Georgia, serif" font-size="12" fill="#34495E">Ranked by maximum enclosed area (descending)</text>
+  <g transform="translate(20, 80)">
+  <rect width="300" height="350" fill="#FAFAFA" rx="8" ry="8"/>
+  <path d="M 82.02 45.38 L 40.00 174.70 L 150.00 254.62 L 260.00 174.70 L 217.98 45.38 Z" fill="#4A90D9" fill-opacity="0.25" stroke="#4A90D9" stroke-width="0.5" stroke-opacity="0.4"/>
+  <line x1="82.02" y1="45.38" x2="217.98" y2="45.38" stroke="#2C3E50" stroke-width="2.0" stroke-linecap="round"/>
+  <line x1="82.02" y1="45.38" x2="40.00" y2="174.70" stroke="#2C3E50" stroke-width="2.0" stroke-linecap="round"/>
+  <line x1="217.98" y1="45.38" x2="260.00" y2="174.70" stroke="#2C3E50" stroke-width="2.0" stroke-linecap="round"/>
+  <line x1="40.00" y1="174.70" x2="150.00" y2="254.62" stroke="#2C3E50" stroke-width="2.0" stroke-linecap="round"/>
+  <line x1="260.00" y1="174.70" x2="150.00" y2="254.62" stroke="#2C3E50" stroke-width="2.0" stroke-linecap="round"/>
+  <circle cx="82.02" cy="45.38" r="3.5" fill="#2C3E50"/>
+  <circle cx="217.98" cy="45.38" r="3.5" fill="#2C3E50"/>
+  <circle cx="40.00" cy="174.70" r="3.5" fill="#2C3E50"/>
+  <circle cx="260.00" cy="174.70" r="3.5" fill="#2C3E50"/>
+  <circle cx="150.00" cy="254.62" r="3.5" fill="#2C3E50"/>
+  <text x="150.0" y="312" text-anchor="middle" font-family="CMU Serif, Georgia, serif" font-size="13" font-weight="bold" fill="#34495E">Rank 1</text>
+  <text x="150.0" y="330" text-anchor="middle" font-family="CMU Serif, Georgia, serif" font-size="11" fill="#34495E">Area = 1.720477</text>
+  <text x="150.0" y="294" text-anchor="middle" font-family="CMU Serif, Georgia, serif" font-size="10" fill="#34495E">5-gon</text>
+  </g>
+  <g transform="translate(340, 80)">
+  <rect width="300" height="350" fill="#FAFAFA" rx="8" ry="8"/>
+  <path d="M 107.99 148.25 L 107.99 260.00 L 219.74 260.00 L 219.74 148.25 L 107.99 148.25 L 80.26 40.00 Z" fill="#4A90D9" fill-opacity="0.25" stroke="#4A90D9" stroke-width="0.5" stroke-opacity="0.4"/>
+  <line x1="107.99" y1="148.25" x2="219.74" y2="148.25" stroke="#2C3E50" stroke-width="2.0" stroke-linecap="round"/>
+  <line x1="107.99" y1="148.25" x2="107.99" y2="260.00" stroke="#2C3E50" stroke-width="2.0" stroke-linecap="round"/>
+  <line x1="107.99" y1="148.25" x2="80.26" y2="40.00" stroke="#2C3E50" stroke-width="2.0" stroke-linecap="round"/>
+  <line x1="219.74" y1="148.25" x2="219.74" y2="260.00" stroke="#2C3E50" stroke-width="2.0" stroke-linecap="round"/>
+  <line x1="107.99" y1="260.00" x2="219.74" y2="260.00" stroke="#2C3E50" stroke-width="2.0" stroke-linecap="round"/>
+  <circle cx="107.99" cy="148.25" r="3.5" fill="#2C3E50"/>
+  <circle cx="219.74" cy="148.25" r="3.5" fill="#2C3E50"/>
+  <circle cx="107.99" cy="260.00" r="3.5" fill="#2C3E50"/>
+  <circle cx="80.26" cy="40.00" r="3.5" fill="#2C3E50"/>
+  <circle cx="219.74" cy="260.00" r="3.5" fill="#2C3E50"/>
+  <text x="150.0" y="312" text-anchor="middle" font-family="CMU Serif, Georgia, serif" font-size="13" font-weight="bold" fill="#34495E">Rank 2</text>
+  <text x="150.0" y="330" text-anchor="middle" font-family="CMU Serif, Georgia, serif" font-size="11" fill="#34495E">Area = 1.000000</text>
+  <text x="150.0" y="294" text-anchor="middle" font-family="CMU Serif, Georgia, serif" font-size="10" fill="#34495E">4-gon+1p</text>
+  </g>
+  <g transform="translate(660, 80)">
+  <rect width="300" height="350" fill="#FAFAFA" rx="8" ry="8"/>
+  <path d="M 86.49 150.00 L 213.51 150.00 L 150.00 260.00 Z" fill="#4A90D9" fill-opacity="0.25" stroke="#4A90D9" stroke-width="0.5" stroke-opacity="0.4"/>
+  <path d="M 86.49 150.00 L 150.00 40.00 L 213.51 150.00 Z" fill="#D4A84B" fill-opacity="0.25" stroke="#D4A84B" stroke-width="0.5" stroke-opacity="0.4"/>
+  <line x1="86.49" y1="150.00" x2="213.51" y2="150.00" stroke="#2C3E50" stroke-width="2.0" stroke-linecap="round"/>
+  <line x1="86.49" y1="150.00" x2="150.00" y2="40.00" stroke="#2C3E50" stroke-width="2.0" stroke-linecap="round"/>
+  <line x1="86.49" y1="150.00" x2="150.00" y2="260.00" stroke="#2C3E50" stroke-width="2.0" stroke-linecap="round"/>
+  <line x1="213.51" y1="150.00" x2="150.00" y2="40.00" stroke="#2C3E50" stroke-width="2.0" stroke-linecap="round"/>
+  <line x1="213.51" y1="150.00" x2="150.00" y2="260.00" stroke="#2C3E50" stroke-width="2.0" stroke-linecap="round"/>
+  <circle cx="86.49" cy="150.00" r="3.5" fill="#2C3E50"/>
+  <circle cx="213.51" cy="150.00" r="3.5" fill="#2C3E50"/>
+  <circle cx="150.00" cy="40.00" r="3.5" fill="#2C3E50"/>
+  <circle cx="150.00" cy="260.00" r="3.5" fill="#2C3E50"/>
+  <text x="150.0" y="312" text-anchor="middle" font-family="CMU Serif, Georgia, serif" font-size="13" font-weight="bold" fill="#34495E">Rank 3</text>
+  <text x="150.0" y="330" text-anchor="middle" font-family="CMU Serif, Georgia, serif" font-size="11" fill="#34495E">Area = 0.866025</text>
+  <text x="150.0" y="294" text-anchor="middle" font-family="CMU Serif, Georgia, serif" font-size="10" fill="#34495E">4V5E-2c</text>
+  </g>
+  <g transform="translate(980, 80)">
+  <rect width="300" height="350" fill="#FAFAFA" rx="8" ry="8"/>
+  <path d="M 146.81 119.72 L 203.40 217.75 L 260.00 119.72 L 146.81 119.72 L 40.00 82.25 L 146.81 119.72 L 253.57 157.32 Z" fill="#4A90D9" fill-opacity="0.25" stroke="#4A90D9" stroke-width="0.5" stroke-opacity="0.4"/>
+  <line x1="146.81" y1="119.72" x2="260.00" y2="119.72" stroke="#2C3E50" stroke-width="2.0" stroke-linecap="round"/>
+  <line x1="146.81" y1="119.72" x2="203.40" y2="217.75" stroke="#2C3E50" stroke-width="2.0" stroke-linecap="round"/>
+  <line x1="146.81" y1="119.72" x2="253.57" y2="157.32" stroke="#2C3E50" stroke-width="2.0" stroke-linecap="round"/>
+  <line x1="146.81" y1="119.72" x2="40.00" y2="82.25" stroke="#2C3E50" stroke-width="2.0" stroke-linecap="round"/>
+  <line x1="260.00" y1="119.72" x2="203.40" y2="217.75" stroke="#2C3E50" stroke-width="2.0" stroke-linecap="round"/>
+  <circle cx="146.81" cy="119.72" r="3.5" fill="#2C3E50"/>
+  <circle cx="260.00" cy="119.72" r="3.5" fill="#2C3E50"/>
+  <circle cx="203.40" cy="217.75" r="3.5" fill="#2C3E50"/>
+  <circle cx="253.57" cy="157.32" r="3.5" fill="#2C3E50"/>
+  <circle cx="40.00" cy="82.25" r="3.5" fill="#2C3E50"/>
+  <text x="150.0" y="312" text-anchor="middle" font-family="CMU Serif, Georgia, serif" font-size="13" font-weight="bold" fill="#34495E">Rank 4</text>
+  <text x="150.0" y="330" text-anchor="middle" font-family="CMU Serif, Georgia, serif" font-size="11" fill="#34495E">Area = 0.433013</text>
+  <text x="150.0" y="294" text-anchor="middle" font-family="CMU Serif, Georgia, serif" font-size="10" fill="#34495E">3-gon+2p</text>
+  </g>
+  <g transform="translate(20, 450)">
+  <rect width="300" height="350" fill="#FAFAFA" rx="8" ry="8"/>
+  <path d="M 128.15 152.37 L 40.00 139.05 L 95.61 69.37 Z" fill="#4A90D9" fill-opacity="0.25" stroke="#4A90D9" stroke-width="0.5" stroke-opacity="0.4"/>
+  <line x1="128.15" y1="152.37" x2="217.29" y2="152.37" stroke="#2C3E50" stroke-width="2.0" stroke-linecap="round"/>
+  <line x1="128.15" y1="152.37" x2="40.00" y2="139.05" stroke="#2C3E50" stroke-width="2.0" stroke-linecap="round"/>
+  <line x1="128.15" y1="152.37" x2="95.61" y2="69.37" stroke="#2C3E50" stroke-width="2.0" stroke-linecap="round"/>
+  <line x1="217.29" y1="152.37" x2="260.00" y2="230.63" stroke="#2C3E50" stroke-width="2.0" stroke-linecap="round"/>
+  <line x1="40.00" y1="139.05" x2="95.61" y2="69.37" stroke="#2C3E50" stroke-width="2.0" stroke-linecap="round"/>
+  <circle cx="128.15" cy="152.37" r="3.5" fill="#2C3E50"/>
+  <circle cx="217.29" cy="152.37" r="3.5" fill="#2C3E50"/>
+  <circle cx="40.00" cy="139.05" r="3.5" fill="#2C3E50"/>
+  <circle cx="95.61" cy="69.37" r="3.5" fill="#2C3E50"/>
+  <circle cx="260.00" cy="230.63" r="3.5" fill="#2C3E50"/>
+  <text x="150.0" y="312" text-anchor="middle" font-family="CMU Serif, Georgia, serif" font-size="13" font-weight="bold" fill="#34495E">Rank 5</text>
+  <text x="150.0" y="330" text-anchor="middle" font-family="CMU Serif, Georgia, serif" font-size="11" fill="#34495E">Area = 0.433013</text>
+  <text x="150.0" y="294" text-anchor="middle" font-family="CMU Serif, Georgia, serif" font-size="10" fill="#34495E">3-gon+2p</text>
+  </g>
+  <g transform="translate(340, 450)">
+  <rect width="300" height="350" fill="#FAFAFA" rx="8" ry="8"/>
+  <path d="M 187.35 153.00 L 130.35 54.29 L 73.36 153.00 L 187.35 153.00 L 226.64 260.00 Z" fill="#4A90D9" fill-opacity="0.25" stroke="#4A90D9" stroke-width="0.5" stroke-opacity="0.4"/>
+  <line x1="187.35" y1="153.00" x2="73.36" y2="153.00" stroke="#2C3E50" stroke-width="2.0" stroke-linecap="round"/>
+  <line x1="187.35" y1="153.00" x2="130.35" y2="54.29" stroke="#2C3E50" stroke-width="2.0" stroke-linecap="round"/>
+  <line x1="187.35" y1="153.00" x2="226.64" y2="260.00" stroke="#2C3E50" stroke-width="2.0" stroke-linecap="round"/>
+  <line x1="73.36" y1="153.00" x2="88.30" y2="40.00" stroke="#2C3E50" stroke-width="2.0" stroke-linecap="round"/>
+  <line x1="73.36" y1="153.00" x2="130.35" y2="54.29" stroke="#2C3E50" stroke-width="2.0" stroke-linecap="round"/>
+  <circle cx="187.35" cy="153.00" r="3.5" fill="#2C3E50"/>
+  <circle cx="73.36" cy="153.00" r="3.5" fill="#2C3E50"/>
+  <circle cx="130.35" cy="54.29" r="3.5" fill="#2C3E50"/>
+  <circle cx="226.64" cy="260.00" r="3.5" fill="#2C3E50"/>
+  <circle cx="88.30" cy="40.00" r="3.5" fill="#2C3E50"/>
+  <text x="150.0" y="312" text-anchor="middle" font-family="CMU Serif, Georgia, serif" font-size="13" font-weight="bold" fill="#34495E">Rank 6</text>
+  <text x="150.0" y="330" text-anchor="middle" font-family="CMU Serif, Georgia, serif" font-size="11" fill="#34495E">Area = 0.433013</text>
+  <text x="150.0" y="294" text-anchor="middle" font-family="CMU Serif, Georgia, serif" font-size="10" fill="#34495E">3-gon+2p</text>
+  </g>
+</svg>

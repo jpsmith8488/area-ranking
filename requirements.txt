@@ -1,0 +1,6 @@
+# Area Ranking of Connected Planar Frameworks
+# Python >= 3.10 required
+
+numpy>=1.24
+scipy>=1.10
+networkx>=3.1
